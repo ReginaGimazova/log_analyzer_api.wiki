@@ -38,7 +38,7 @@
 
 `GET /explain` - get all status configurations with 'EXPLAIN' type
 
-> **additional params **
+> **additional params**
 
 > `searchTables` - set of tables (if user didn't choose any table, searchTables = empty set)
 > `page` - number of page
@@ -47,7 +47,7 @@
 
 `GET /profile` - get all status configurations with 'PROFILE' type
 
-> **additional params **
+> **additional params**
 
 > `searchTables` - set of tables (if user didn't choose any table, searchTables = empty set)
 > `page` - number of page
