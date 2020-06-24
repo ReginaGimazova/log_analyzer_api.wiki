@@ -23,9 +23,9 @@
 
  > **additional params**
  
- > value - status value (for example 'using temporary table')
+ > `value` - status value (for example 'using temporary table')
 
- > type: configuration type: 'EXPLAIN' or 'PROFILE',
+ > `type`: configuration type: 'EXPLAIN' or 'PROFILE',
 
 `GET /tables` - get all tables
 
