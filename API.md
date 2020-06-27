@@ -54,7 +54,7 @@
 
 `POST /profile/update` - re-executing the profiling for all queries
 
-`GET /filteredQueries` - 
+`GET /filteredQueries` - get filtered queries
 
 > **additional params**
 
@@ -62,5 +62,5 @@
 
 > `type` - explain or profile
 
-('EXPLAIN' status - filtered queries relation stored in 'explain_replay_info' table, 
+> ('EXPLAIN' status - filtered queries relation stored in 'explain_replay_info' table, 
 'PROFILE' status - filtered queries relation stored in 'profile_replay_info' table)
