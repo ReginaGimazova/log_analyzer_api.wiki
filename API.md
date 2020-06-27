@@ -7,8 +7,12 @@
 
 `GET /configuration` - get all statuses configuration ('EXPLAIN' and 'PROFILE' types statuses configuration)
 
-`POST /configuration` - update 
+`POST /configuration/update` - update statuses configuration
 
+ > **additional params**
+
+ > `statuses` - configuration objects ({id: 0, value: 'using temporary table', type: 'EXPLAIN' (or 'PROFILE'), mode: 1 (or 0)})
+ 
 `POST /configuration/add` - add new status configuration
 
  > **additional params**
