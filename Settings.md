@@ -1,10 +1,12 @@
-### Query log file
-1. Open EC2 instance
-2. Place query_log.sql file, you can place log in /home/ubuntu/log_analyzer directory
+### Query log file placement
+1. Open EC2 instance in terminal
+2. Switch to target directory, for example:
 
 `cd /home/ububtu/log_analyzer`
 
-3. Write pass to this file in /home/ububtu/log_analyzer/log_analyzer_api directory, .env file:
+2. Put query_log.sql file
+
+3. Write pass to this file in /home/ububtu/log_analyzer/log_analyzer_api/.env file, LOG_PATH variables:
 
 `cd /home/ububtu/log_analyzer/log_analyzer_api`
 
@@ -12,11 +14,12 @@
 
 ### RDS endpoints, user name, password
 For update this environment variables:
-1. Open EC2 instance
+1. Open EC2 instance in terminal
+
 2. Go to /home/ububtu/log_analyzer/log_analyzer_api directory and open .env file
 
 `cd /home/ububtu/log_analyzer/log_analyzer_api`
 
 `nano .env`
 
-3. Change this variables and save
+3. Change variables and save (variables description you can read in README)
