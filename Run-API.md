@@ -1,6 +1,8 @@
 1. In terminal: go to log_analyzer/log_analyzer_api
-2. Run npm start (then change to starting by pm2)
+`cd log_analyzer/log_analyzer_api`
+
+2. Run app throw pm2
+`pm2 start ecosystem.config.js --env production`
 
 
-Work on start app by pm2 now
-https://pm2.keymetrics.io/docs/usage/application-declaration
+Useful: https://pm2.keymetrics.io/docs/usage/application-declaration
