@@ -6,4 +6,5 @@ Error and Info logs are recorded in logs.log file
 2. `cat logs.log` - you can use other command
 
 [Info] messages need for see query log file analysis step
+
 [Error] you can see critical errors, which can break application
